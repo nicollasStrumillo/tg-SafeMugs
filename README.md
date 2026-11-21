@@ -1,12 +1,12 @@
 # SafeMugs | Loja Vulnerável
 
-Projeto de Trabalho de Graduação (TG) — loja virtual **intencionalmente vulnerável** para ensino de segurança ofensiva.
+Projeto de Trabalho de Graduação (TG) — loja virtual **intencionalmente vulnerável** para ensino de segurança ofensiva para estudantes de programação iniciantes ou intermediários. 
 
 ## Integrantes
 
-- Eunata Vinicius Oliveira Ferpa
-- Gustavo Araujo Pereira
-- Nicollas Marques Strumillo
+- Eunata Vinicius Oliveira Ferpa: 2040482413027 - Noite
+- Gustavo Araujo Pereira: 2040482423029 - Noite
+- Nicollas Marques Strumillo: 2040482413013 - Noite
 
 ## Visão Geral
 
@@ -108,13 +108,16 @@ Acesse em qualquer opção Docker:
 - Backend: `http://localhost:8080` (`/api`, `/imagens`, `/notifications`)
 - MySQL: interno `db:3306` (externo não exposto; backend usa `server=db` via `ConnectionStrings__DefaultConnection`)
 
-## Guias de categoria (score-board)
+## Usuarios
 
-O pill da categoria de um desafio abre, quando há guia registrado, uma modal de leitura com um documento Markdown didático sobre a exploração e o impacto daquela categoria de falha.
+Usuários de teste: 
+<Cliente/felipe.rocha@safemugs.com/sunshine>  
+<Administrador/admin@email.com/SafeAdminMugs!>
+Observação: Absolutamente todos os dados necessários para realizar os testes já são pré-cadastrados automaticamente na inicialização do sistema. Adicionalmente, é possível cadastrar usuários também se julgar necessário. 
 
-- Os guias são arquivos `.md` servidos estaticamente a partir de `frontend/public/guias-categoria/`; imagens ficam em `frontend/public/guias-categoria/imagens/` e são referenciadas como `![Descrição](/guias-categoria/imagens/arquivo.svg)`.
-- O registro das categorias que possuem guia fica em `frontend/src/app/pages/score-board/guias-categoria/guias-categoria.registro.ts` e começa vazio: uma categoria só exibe o pill clicável depois que seu guia for registrado lá, informando o valor do enum `CategoriaDesafio` do backend (ex.: `SqlInjection`) e o caminho do arquivo.
-- Blocos de código (ex.: ` ```sql `) são realçados com o `highlight.js` já usado no projeto.
+## Links
+- Vídeo de apresentação: https://youtu.be/Lju4AJoSbAI?si=OHEQwDa2IRhqSoIm 
+- Protótipos no Figma: https://www.figma.com/design/MJt1kY1BYlk61Kfl41aUhS/SafeMugs---Prototipos?node-id=0-1&t=wqornmy6nbd15Hlr-1
 
 ## Atribuição de créditos
 
