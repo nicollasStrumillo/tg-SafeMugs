@@ -54,6 +54,7 @@
 }
 
 .brand-copy {
+	font-family: var(--sm-body);
 	display: grid;
 	gap: 0.1rem;
 }
@@ -63,7 +64,6 @@
 	font-weight: 700;
 	letter-spacing: 0.08em;
 	line-height: 1;
-	text-transform: uppercase;
 }
 
 .brand-copy small {

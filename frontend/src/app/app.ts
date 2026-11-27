@@ -38,7 +38,6 @@ import { Desafiosnav } from './shared/desafiosnav/desafiosnav';
 	changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class App {
-	protected readonly appName = 'SafeMugs';
 	protected readonly auth = inject(AuthSessionService);
 	private readonly router = inject(Router);
 	private readonly scoreBoardService = inject(ScoreBoardService);
