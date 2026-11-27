@@ -2,11 +2,14 @@
 
 Projeto de Trabalho de Graduação (TG) — loja virtual **intencionalmente vulnerável** para ensino de segurança ofensiva para estudantes de programação iniciantes ou intermediários. 
 
+## Resolução de todos os Desafios
+O arquivo [RESOLUCOES.md](./RESOLUCOES.md) **contém a resolução passo a passo de todos os 33 Desafios do SafeMugs**.
+
 ## Integrantes
 
-- Eunata Vinicius Oliveira Ferpa: 2040482413027 - Noite
-- Gustavo Araujo Pereira: 2040482423029 - Noite
-- Nicollas Marques Strumillo: 2040482413013 - Noite
+- Eunata Vinicius Oliveira Ferpa
+- Gustavo Araujo Pereira
+- Nicollas Marques Strumillo
 
 ## Visão Geral
 
@@ -107,17 +110,6 @@ Acesse em qualquer opção Docker:
 - Frontend: `http://localhost:4200`
 - Backend: `http://localhost:8080` (`/api`, `/imagens`, `/notifications`)
 - MySQL: interno `db:3306` (externo não exposto; backend usa `server=db` via `ConnectionStrings__DefaultConnection`)
-
-## Usuarios
-
-Usuários de teste: 
-<Cliente/felipe.rocha@safemugs.com/sunshine>  
-<Administrador/admin@email.com/SafeAdminMugs!>
-Observação: Absolutamente todos os dados necessários para realizar os testes já são pré-cadastrados automaticamente na inicialização do sistema. Adicionalmente, é possível cadastrar usuários também se julgar necessário. 
-
-## Links
-- Vídeo de apresentação: https://youtu.be/Lju4AJoSbAI?si=OHEQwDa2IRhqSoIm 
-- Protótipos no Figma: https://www.figma.com/design/MJt1kY1BYlk61Kfl41aUhS/SafeMugs---Prototipos?node-id=0-1&t=wqornmy6nbd15Hlr-1
 
 ## Atribuição de créditos
 
